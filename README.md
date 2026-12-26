@@ -1,6 +1,6 @@
-### 💮 OKTAVIA AYU
+### 💮 𝙿𝚞𝚝𝚛𝚒 𝙾𝚔𝚝𝚊𝚟𝚒𝚊
 
-<a href="https://ibb.co.com/H9Pn20H"><img src="https://i.ibb.co.com/GrMcJX5/1790535732890.jpg" alt="1790535732890" border="0"></a>
+<a href="https://ibb.co.com/H9Pn20H"><img src="oktaviazyn.png" alt="1790535732890" border="0"></a>
 
 ---
 
@@ -17,19 +17,18 @@
 
   <!-- Badges Social Media & Contact -->
   <p align="center">
-    <a href="https://wa.me/6281936287658"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-    <a href="https://www.instagram.com/putrii.oktavia22"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="https://tiktok.com/@putriioktavia22"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a> 
-   <a href="mailto:oktaviaayu652@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+    <a href="https://wa.me/6281936287658"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="https://www.instagram.com/putrii.oktavia22"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://tiktok.com/@putriioktavia22"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" alt="TikTok" /></a> 
+   <a href="mailto:oktaviaayu652@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
   </p>
 
 </div>
 
 ----
 
-### 🚀 about me
-
-USERNAME: Bagus Al Firmando
+###  about me
+USERNAME: Putri Oktavia
 ROLE: Tech & Project Enthusiast
 LOCATION: Indonesia 🇮🇩
 ⇨⇨⇨⇨⇨⇨⇨⇨
